@@ -1,0 +1,17 @@
+# Large generated zip — not needed in repo
+stitch_busislots_real_time_ad_marketplace.zip
+
+# Extracted stitch assets (reference screenshots only)
+extracted/
+
+# Node / platform dev folder
+platform/node_modules/
+platform/.next/
+platform/.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
